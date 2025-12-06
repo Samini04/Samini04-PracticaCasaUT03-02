@@ -9,7 +9,7 @@
 He modificado completamente estilos, tipografías, colores, espaciados y distribución de elementos utilizando TailwindCSS.
 La interfaz sigue fielmente mi diseño base y mantiene coherencia visual en todas las páginas.
 
-![alt text](image-7.png)
+![alt text](image-15.png)
 
 ### b. Análisis y modificación del código
 He revisado y adaptado el código generado, ajustando clases, jerarquías y contenedores para que todo quede limpio, coherente y fácil de mantener.  
@@ -18,7 +18,7 @@ La maquetación de `List.jsx` y otros componentes está optimizada, ordenada y l
 
 ### c. Aplicación funcional
 
-![alt text](image-4.png)
+![alt text](image-16.png)
 
 ## 2. Creación de componentes
 
@@ -35,9 +35,8 @@ a-pertura/cierre del menú responsivo
 - botón volver atrás
 
 Esto garantiza una interacción natural y fluida.
-![alt text](image-8.png)
+![alt text](image-17.png)
 
-![alt text](image-9.png)
 
 ###  Documentación de componentes
 Estan los componentes documentados con JavaDoc
@@ -49,10 +48,10 @@ He estructurado cada vista respetando jerarquía visual:
 
 - Cabecera fija
 - Navegación clara
-![alt text](image-11.png)
+![alt text](image-18.png)
 - Productos alineados en grid responsivo
 - Botones y acciones distribuídos de forma coherente
-![alt text](image-12.png)
+
 ## b. Accesibilidad básica
 He aplicado varios principios de accesibilidad, como:
 
@@ -65,7 +64,7 @@ He aplicado varios principios de accesibilidad, como:
 
 La aplicación es usable por teclado y lectores de pantalla.
 
-![alt text](image-10.png)
+![alt text](image-16.png)
 ## c. Pruebas de usabilidad
 
 Tanto en móvil como en escritorio puedes navegar con solo el teclado TAB, tambien el menu de hamburguesa se aprece segun el tamaño de pantalla.

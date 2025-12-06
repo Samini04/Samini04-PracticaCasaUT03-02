@@ -1,7 +1,6 @@
 /**
  * Componente Raíz y Configuración de Enrutamiento.
  * * Define la arquitectura de navegación de DOM.
- * Organiza las rutas en Contenedor y AdminLayout.
  * Gestiona redirecciones y rutas comodín para errores 404.
  * * @component
  */
@@ -14,7 +13,7 @@ import ProductosPage from "./pages/ProductosPages";
 import DetailPage from './pages/DetailPage';
 import ErrorPage from './pages/ErrorPage';
 import Admin from './pages/Admin';
-import AdminLayout from './pages/AdminLayout';
+
 
 
 function App() {
@@ -32,7 +31,7 @@ function App() {
         <Route path='/producto/:id' element={<DetailPage />} />
       </Route>
 
-      <Route path="/admin" element={<AdminLayout />}>
+      <Route path="/admin" element={<Admin />}>
         <Route index element={<Admin />} />
       </Route>
 

@@ -11,13 +11,13 @@ import "../assets/styles/index.css";
 export default function Header() {
   return (
     <header role="banner" className="header">
-      <div className="header-container"> {/* <-- Este es el contenedor Flexbox */}
+      <div className="header-container"> 
         {/* Logo / Título */}
         <Link to="/" className="header-logo" aria-label="Inicio - TerraBloom">
           <span>TerraBloom</span>
         </Link>
 
-        <Nav /> {/* <-- Este elemento tiene el botón y el menú */}
+        <Nav /> 
       </div>
     </header>
   );
